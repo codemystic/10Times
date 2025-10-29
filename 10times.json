@@ -1,0 +1,457 @@
+{
+  "url": "https://10times.com/india",
+  "events_count": 50,
+  "events": [
+    {
+      "name": "Asia Labex 2025",
+      "date_place": "13 - 15 Nov 2025, HEC Exhibition Centre, Gandhinagar",
+      "website": "https://10times.com/india-labex",
+      "description": "\"India's Biggest Dedicated Laboratory Expo\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors, 300 Exhibitors",
+      "organizer": "Fenza Exhibitions Pvt. Ltd."
+    },
+    {
+      "name": "AutoTechnicia 2025 (AutoTech)",
+      "date_place": "14 - 16 Nov 2025, Bombay Exhibition Centre (BEC), Mumbai",
+      "website": "https://10times.com/e1h4-9f48-szps-p",
+      "description": "\"B2B Trade Fair for Automotive Aftermarket Industry & OEMs\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "20.0k Visitors",
+      "organizer": "S.D. Promo Media Pvt. Ltd"
+    },
+    {
+      "name": "Global Flooring Solutions Expo 2025 (GFLOOR)",
+      "date_place": "14 - 16 Nov 2025, Hitex Exhibition Center, Hyderabad",
+      "website": "https://10times.com/e1ds-z105-7xrp-x",
+      "description": "\"Landmark event to explore innovations that are shaping the future of flooring.\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors, 500+ Exhibitors",
+      "organizer": "Hyderabad International Trade Expositions Limited"
+    },
+    {
+      "name": "PackPlus South 2025",
+      "date_place": "07 - 09 Nov 2025, Hitex Exhibition Center, Hyderabad",
+      "website": "https://10times.com/packplus-south",
+      "description": "\"South India's Largest Packaging Exhibition\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.5k Visitors, 250 Exhibitors",
+      "organizer": "RX Mumbai"
+    },
+    {
+      "name": "Indian Fharma Fair 2025 (IFF)",
+      "date_place": "07 - 08 Nov 2025, Palace Grounds, Bengaluru",
+      "website": "https://10times.com/e1zd-52dd-1p5r",
+      "description": "\"One Stop Solution For Pharma Industry\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "6000 Visitors, 100 Exhibitors",
+      "organizer": "INDIAN FHARMA FAIR"
+    },
+    {
+      "name": "Oil & Gas Annual Conference and Expo 2025",
+      "date_place": "26 - 28 Nov 2025, Yashobhoomi, New Delhi",
+      "website": "https://10times.com/e1ds-gkd1-7rh1-5",
+      "description": "\"India's Biggest Oil & Gas Expo\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "5000 Visitors, 100 Exhibitors",
+      "organizer": "ETEnergyWorld"
+    },
+    {
+      "name": "Bakery Business Trade Show 2025 (BB MUMBAI)",
+      "date_place": "30 Oct - 01 Nov 2025, Jio World Convention Centre, Mumbai",
+      "website": "https://10times.com/bakery-business",
+      "description": "\"National Trade Fair for the Bakery, Patisserie and Chocolate Industry\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "12.0k Visitors, 175 Exhibitors",
+      "organizer": "Hospitality First India Pvt Ltd"
+    },
+    {
+      "name": "Auto EV Bharat 2025",
+      "date_place": "19 - 21 Nov 2025, KTPO Convention Centre, Whitefeild, Bengaluru",
+      "website": "https://10times.com/e1r0-2f20-kkdx",
+      "description": "\"An Automotive & EV Technology Show\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "25.0k Visitors, 350 Exhibitors",
+      "organizer": "New Delhi Print Media Pvt. Ltd."
+    },
+    {
+      "name": "ACETECH MUMBAI 2025",
+      "date_place": "06 - 09 Nov 2025, Bombay Exhibition Centre (BEC), Mumbai",
+      "website": "https://10times.com/et-acetech-mumbai",
+      "description": "\"The Ultimate Architecture Design and Build Expo\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "864.9k Visitors",
+      "organizer": "ABEC Exhibitions & Conferences Pvt. Ltd."
+    },
+    {
+      "name": "Cable & Wire Fair 2025 (CWF)",
+      "date_place": "04 - 06 Nov 2025, Pragati Maidan, New Delhi",
+      "website": "https://10times.com/cable-wire-fair-new-delhi",
+      "description": "\"The Global Wire & Cable Industry Exhibition\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "12.0k Visitors, 250 Exhibitors",
+      "organizer": "Tulip 3P Media Pvt. Ltd."
+    },
+    {
+      "name": "The Battery Show India 2025",
+      "date_place": "30 Oct - 01 Nov 2025, INDIA EXPO CENTRE &amp; MART, Greater Noida",
+      "website": "https://10times.com/e1k0-h6fs-0hf9",
+      "description": "The Battery Show India connects engineers, business leaders, industry experts, and innovators globally to discover groundbreaking products, explore advancements, and create impactful solutions for the future.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors, 500+ Exhibitors",
+      "organizer": "Informa Markets - India"
+    },
+    {
+      "name": "Fire Safety and Security Trade Show 2025 (FIRSST)",
+      "date_place": "16 - 18 Nov 2025, HEC Exhibition Centre, Gandhinagar",
+      "website": "https://10times.com/e12h-hx6k-hh5p-2",
+      "description": "\"Fire Safety & Security Tradeshow\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors",
+      "organizer": "Brahmani Events & Exhibitions Pvt.Ltd"
+    },
+    {
+      "name": "India Manufacturing Show 2025 (IMS)",
+      "date_place": "06 - 08 Nov 2025, Bangalore International Exhibition Centre, Bengaluru",
+      "website": "https://10times.com/india-manufacturing-show",
+      "description": "\"Forging India's Manufacturing Future\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "20.0k Visitors, 400 Exhibitors",
+      "organizer": "IMS FOUNDATION"
+    },
+    {
+      "name": "Bharat Food Expo 2025 (BFE)",
+      "date_place": "28 - 30 Nov 2025, Jaipur Exhibition &amp; Convention Centre, Jaipur",
+      "website": "https://10times.com/e1d1-7g26-zskg-k",
+      "description": "\"The Food Processing, Products & Hospitality Event\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "20.0k Visitors, 400 Exhibitors",
+      "organizer": "ReEnvision Events Private Limited"
+    },
+    {
+      "name": "ProWine Mumbai 2025",
+      "date_place": "31 Oct - 01 Nov 2025, Jio World Convention Centre, Mumbai",
+      "website": "https://10times.com/e1zz-43rg-1xh9",
+      "description": "\"International Trade Fair for Wines & Spirits\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "4000 Visitors",
+      "organizer": "Messe Dusseldorf India Pvt. Ltd."
+    },
+    {
+      "name": "Franchise India Mumbai 2025",
+      "date_place": "14 - 15 Nov 2025, Jio World Convention Centre, Mumbai",
+      "website": "https://10times.com/e12x-fxd6-d2g8",
+      "description": "\"The Largest Franchise, Retail & Restaurant Show!\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors",
+      "organizer": "Franchiseindia Ltd"
+    },
+    {
+      "name": "ACETECH Delhi 2025",
+      "date_place": "04 - 07 Dec 2025, Bharat Mandapam, New Delhi",
+      "website": "https://10times.com/et-acetech-delhi",
+      "description": "\"The Ultimate Architecture, Design and Build Expo\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "864.9k Visitors, 4095 Exhibitors",
+      "organizer": "ABEC Exhibitions & Conferences Pvt. Ltd."
+    },
+    {
+      "name": "Bharat Pack Expo 2025 (BPE)",
+      "date_place": "28 - 30 Nov 2025, Jaipur Exhibition &amp; Convention Centre, Jaipur",
+      "website": "https://10times.com/e1d2-9g2s-6rkd-r",
+      "description": "\"The Packaging & Supply Chain Event\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors, 300 Exhibitors",
+      "organizer": "ReEnvision Events Private Limited"
+    },
+    {
+      "name": "International Real Estate Expo, New Delhi 2025 (IREX)",
+      "date_place": "07 - 08 Nov 2025, Le Meridien New Delhi, New Delhi",
+      "website": "https://10times.com/irex",
+      "description": "\"India Only Show of International Property\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "1200 Visitors, 35 Exhibitors",
+      "organizer": "Global Media Network"
+    },
+    {
+      "name": "Open Source India 2025 (OSI)",
+      "date_place": "05 - 06 Nov 2025, NIMHANS Convention Centre, Bengaluru",
+      "website": "https://10times.com/osic",
+      "description": "\"Asia's No. 1 Conference On Open Source\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "2500 Delegates, 30 Exhibitors",
+      "organizer": "EFY Enterprises Private Limited"
+    },
+    {
+      "name": "Indore Food Expo 2025 (IFX-Indore)",
+      "date_place": "14 - 16 Nov 2025, Urban Haat, Indore",
+      "website": "https://10times.com/e1r3-2f24-kfzr",
+      "description": "\"Food Means Business in Indore\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "20.0k Visitors",
+      "organizer": "Indore Infoline Pvt. Ltd."
+    },
+    {
+      "name": "International Mining, Equipment & Minerals Exhibition 2025 (IME)",
+      "date_place": "30 Oct - 02 Nov 2025, Biswa Bangla Mela Prangan, Kolkata",
+      "website": "https://10times.com/international-mining-exhibition",
+      "description": "The International Mining, Equipment & Minerals Exhibition features mining machinery, raw materials, minerals, and metals. It provides a platform for exploring business opportunities, products, and industry technology advancements, promoting India's mining future.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "- 10.0k Visitors, 500+ Exhibitors",
+      "organizer": "TAFCON Projects (India) Pvt. Ltd."
+    },
+    {
+      "name": "Red Hat Summit 2025",
+      "date_place": "JW Marriott Mumbai Sahar, Mumbai",
+      "website": "https://10times.com/red-hat-forum-mumbai",
+      "description": "The Red Hat Forum Mumbai is an essential gathering for those interested in exploring the latest advancements in AI and cloud technologies. Hosted at the Hotel Sahara Star in Mumbai, this event offers attendees a unique opportunity to immerse themselves in the world of Red Hat Enterprise Linux and AI ... Read More",
+      "event_type": "Trade Show",
+      "estimated_turnout": "- Delegates",
+      "organizer": "Red Hat,  Inc"
+    },
+    {
+      "name": "India Coverings Expo 2025 (ICE EXPO)",
+      "date_place": "06 - 09 Nov 2025, The Orchid Hotel, Mumbai",
+      "website": "https://10times.com/ice-expo-mumbai",
+      "description": "India Coverings Expo is the biggest platform to showcase Hardware and Surfacing Products. Indulge in purely B2B trade, Connect with traders from all around the globe. With Each coming Edition, We deliver and Grow Bigger. Our Vision is to bring all the Products related to Hardware and Surfacing Industry to One Place so that it is fruitful for Our Exhibitors as well as Visitors. ICE EXPO is assembled to ensure an increase in Turnover, Brand Recognition, and Networking with the CEOs of Leading Companies, apart from that embarking on Innovation and Business Exposure for your Brand.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "5000-10000 Visitors, 500+ Exhibitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "Brandland Property Expo 2025 (BPE East)",
+      "date_place": "25 - 26 Oct 2025, Lulu Mall Bengaluru, Bengaluru",
+      "website": "https://10times.com/e1z4-r3s4-x7xx",
+      "description": "\"Promoting besr real estate brands\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "3000 Visitors, 40 Exhibitors",
+      "organizer": "BrandLand Advertising Pvt Ltd"
+    },
+    {
+      "name": "TechSparks 2025 (TS Bangalore)",
+      "date_place": "06 - 08 Nov 2025, Vivanta by Taj - Yeshwantpur, Bangalore, Bengaluru",
+      "website": "https://10times.com/techsparks",
+      "description": "\"Building Bharat Level 3.0\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "2000 Visitors",
+      "organizer": "YourStory Media Private Limited"
+    },
+    {
+      "name": "Mumbai Cloud & Datacenter Convention & Awards 2025",
+      "date_place": "Hotel Sahara Star, Mumbai",
+      "website": "https://10times.com/e1d2-d3x0-f3sg-s",
+      "description": "The Mumbai Cloud & Datacenter Convention & Awards Show showcases India's digital economy and IT sector growth, focusing on performance, flexibility, power management, security, and emerging technology trends.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "- Delegates",
+      "organizer": "W.Media"
+    },
+    {
+      "name": "PRINT PACK Innovation Indore 2025",
+      "date_place": "01 - 03 Nov 2025, Labhganga Exhibition Center, Indore",
+      "website": "https://10times.com/e1d0-53x2-dpzd-d",
+      "description": "The PRINT PACK Innovation Indore is a premier tradeshow dedicated to the packing and packaging industry, taking place at the Labhganga Exhibition Center in Indore, India. This event is organized by the Screen Printers Association of India, a recognized authority in the field, ensuring a high standard of exhibitors and ... Read More",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k - 20.0k Visitors",
+      "organizer": "Screen Printers Association of India"
+    },
+    {
+      "name": "Food A'Fair 2025",
+      "date_place": "14 - 16 Nov 2025, Hitex Exhibition Center, Hyderabad",
+      "website": "https://10times.com/e1k1-r1p0-f6ks",
+      "description": "Food Afair, the new International Trade Fair for Food & Beverage retail trade, aims to connect producers with retail and wholesale traders in India to address the gap in the market and help processors find suitable partners to reach consumers.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k - 20.0k Visitors, 500+ Exhibitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "Rubexpo - International Rubber Expo 2025",
+      "date_place": "06 - 08 Nov 2025, Chennai Trade Centre, Chennai",
+      "website": "https://10times.com/e1dz-hz48-rph2-4",
+      "description": "\"Connecting the Global Rubber Industry\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors",
+      "organizer": "Smart Expos & Fairs (India) Pvt. Ltd"
+    },
+    {
+      "name": "World Dental Show 2025",
+      "date_place": "08 - 09 Nov 2025, Jio World Convention Centre, Mumbai",
+      "website": "https://10times.com/world-dental-show",
+      "description": "\"International Medical & Pharmaceutical Industry Exhibition\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "12.5k Visitors, 152 Exhibitors",
+      "organizer": "IDA"
+    },
+    {
+      "name": "India Med Expo 2025 (IME)",
+      "date_place": "05 - 07 Dec 2025, Hitex Exhibition Center, Hyderabad",
+      "website": "https://10times.com/india-med-expo",
+      "description": "India Med Expo is biggest medical exhibition & conference from last 15 years happening in India. This exhibition provides the best opportunities to cover the enormous Indian healthcare market as well as considering the special potential of the big metropolitan areas with its growing demand and rising investments in the public & private healthcare sector in India.India Med Expo is an annually and specialized show for Medical, Surgical, Hospitals, Diagnostics and other Healthcare Industries. The exhibition brings together healthcare leaders from a variety of disciplines to collaborate and learn",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Visitors, 400 Exhibitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "Print Fair 2025",
+      "date_place": "07 - 09 Nov 2025, Hitex Exhibition Center, Hyderabad",
+      "website": "https://10times.com/print-fair",
+      "description": "Print fair will feature imagesetters, scanners, digital cameras, computers and servers, data storages devises, Software graphic design, image processing, workflow, variable data, DTP, CAD/ CAM, Colour measurement, calibration and management systems etc. This expo will facilitate the Printing and print buyers, Publishers and owners of commercial newspapers by giving them an opportunity to share their expertise with the attendees.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "9888 Visitors, 259 Exhibitors",
+      "organizer": "RX Mumbai"
+    },
+    {
+      "name": "Bengaluru Tech Summit 2025 (BTS)",
+      "date_place": "18 - 20 Nov 2025, Bangalore International Exhibition Centre, Bengaluru",
+      "website": "https://10times.com/bangalore-it-biz",
+      "description": "The Bengaluru Tech Summit is a major tech event in India and Asia, promoting international discussions in areas like FinTech, EdTech, Semiconductors, and Biotechnology. Experts share insights on technological advancements and businesses make cross-linkages for growth in IT and BT.",
+      "event_type": "Trade Show",
+      "estimated_turnout": "10.0k Delegates, 295\nExhibitors Exhibitors",
+      "organizer": "MM ACTIV Sci-Tech Communications"
+    },
+    {
+      "name": "Festival of Architecture and Interior Designing - New Delhi 2025",
+      "date_place": "21 - 22 Nov 2025, NSIC Exhibition Ground, New Delhi",
+      "website": "https://10times.com/foaidindia-new-delhi",
+      "description": "\"The Most Celebrated Architecture & Design Festival\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "6500 Visitors, 350 Exhibitors",
+      "organizer": "Coalesce Eventz India Pvt. Ltd"
+    },
+    {
+      "name": "Annapoorna Inter Food 2025",
+      "date_place": "11 - 13 Dec 2025, Bombay Exhibition Centre (BEC), Mumbai",
+      "website": "https://10times.com/e1d3-6p08-rrdg-k",
+      "description": "\"Redefining Indian Food and Beverage Trade\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "8000 Visitors, 200 Exhibitors",
+      "organizer": "VA Exhibitions ..."
+    },
+    {
+      "name": "Harit Bharat Expo 2026",
+      "date_place": "16 - 18 Jan 2026, Jaipur Exhibition &amp; Convention Centre, Jaipur",
+      "website": "https://10times.com/e1hs-1fr1-p3hs-8",
+      "description": "\"India's Biggest Platform for Clean Energy and Green Technology\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "5000 Visitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "India International Cargo Show 2025 (IICS)",
+      "date_place": "10 - 12 Dec 2025, Jio World Convention Centre, Mumbai",
+      "website": "https://10times.com/e1rs-fg0g-6k29",
+      "description": "\"South Asia's Largest & Premier Cargo & Logistics Exhibition and Conference\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "20.0k Visitors, 200 Exhibitors",
+      "organizer": "Upstream Business Solutions LLP"
+    },
+    {
+      "name": "ET TECH X 2025 (ETTECHX)",
+      "date_place": "11 - 13 Dec 2025, Hitex Exhibition Center, Hyderabad",
+      "website": "https://10times.com/et-tech-x",
+      "description": "\"Where Business Meets Innovation\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "6000 Visitors, 300 Exhibitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "Global Road Construction Conference Lucknow 2025 (GRC)",
+      "date_place": "Indira Gandhi Pratishthan, Lucknow",
+      "website": "https://10times.com/e1h4-8s22-gxzx-k",
+      "description": "\"Bitumen Modified Bitumen and Logistics\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "Delegates",
+      "organizer": "Rex Fuels Management Pvt. Ltd"
+    },
+    {
+      "name": "India Poultry Show 2026",
+      "date_place": "23 - 25 Jan 2026, CODISSIA TRADE FAIR COMPLEX, Coimbatore",
+      "website": "https://10times.com/e1r2-60r9-ddpk",
+      "description": "\"Tamilnadu is the Second Largest Hub Poultry Production in India\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "20.0k Delegates",
+      "organizer": "Prompt Tradefairs( India ) Pvt Ltd"
+    },
+    {
+      "name": "India Med Expo 2026 (IME)",
+      "date_place": "27 Feb - 01 Mar 2026, CODISSIA TRADE FAIR COMPLEX, Coimbatore",
+      "website": "https://10times.com/e1h5-g7fg-23kz-r",
+      "description": "\"Exhibition on Medical, Surgical Instruments, Hospital Equipment & Consumables\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "7000 Visitors, 250 Exhibitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "Profin Expo 2026 (PROFIN)",
+      "date_place": "28 - 29 Mar 2026, Yashobhoomi, New Delhi",
+      "website": "https://10times.com/e1dr-251x-7spg-d",
+      "description": "\"ProFin Expo India 2026 – Uniting Brokers, Crypto Traders, and Blockchain Innovators\"",
+      "event_type": "Trade Show",
+      "estimated_turnout": "25.0k Visitors, 160 Exhibitors",
+      "organizer": "PROFX MEDIA FZ ..."
+    },
+    {
+      "name": "Guangzhou International Screen Printing & Industrial Ink-Jet Printing & Digital Intelligent Printing Expo 2025 (SDPE)",
+      "date_place": "10 - 12 Nov 2025, Mumbai",
+      "website": "https://10times.com/sdpe",
+      "description": "Guangzhou International Screen Printing & Industrial Ink-Jet Printing & Digital Intelligent Printing Expo 2025 will feature products like textile digital printing equipment, pad printing equipment, digital UV flatbed printing equipment, digital direct-injection equipment, etc.",
+      "event_type": "Conference",
+      "estimated_turnout": "30.0k Visitors, 500 Exhibitors",
+      "organizer": "Guangzhou Teyin Exhibition Service Co. , Ltd."
+    },
+    {
+      "name": "COCREATE 2025",
+      "date_place": "India",
+      "website": "https://10times.com/e1hp-sx34-f10d-d",
+      "description": "\"We can make It\"",
+      "event_type": "Conference",
+      "estimated_turnout": "1000 Delegates",
+      "organizer": "alibaba-inc"
+    },
+    {
+      "name": "Automechanika Dubai 2025 (AutomechanikaDubai)",
+      "date_place": "09 - 11 Dec 2025, Mumbai",
+      "website": "https://10times.com/automechanika-middle-east",
+      "description": "\"From Vision to Ignition\"",
+      "event_type": "Conference",
+      "estimated_turnout": "50.0k Visitors, 2400 Exhibitors",
+      "organizer": "Messe Frankfurt Middle East GmbH"
+    },
+    {
+      "name": "ICT&health World Conference 2026 (IWC26)",
+      "date_place": "27 - 29 Jan 2026, Jaipur",
+      "website": "https://10times.com/e14x-pgp2-g1z8",
+      "description": "\"Platform for healthcare leaders, professionals and gouvernements\"",
+      "event_type": "Conference",
+      "estimated_turnout": "0-300 Delegates, 20\nExhibitors Exhibitors",
+      "organizer": "N/A"
+    },
+    {
+      "name": "Florida International Audio Expo 2026",
+      "date_place": "20 - 22 Feb 2026, Noida",
+      "website": "https://10times.com/florida-audio-expo",
+      "description": "\"Listening in Paradise\"",
+      "event_type": "Conference",
+      "estimated_turnout": "4000 Visitors, 130 Exhibitors",
+      "organizer": "Florida International Audio Expo"
+    },
+    {
+      "name": "Autotech Egypt 2025 (AutoTech)",
+      "date_place": "24 - 26 Oct 2025, Delhi",
+      "website": "https://10times.com/auto-tech",
+      "description": "\"Africa's Leading Auto Aftermarket Exhibition\"",
+      "event_type": "Conference",
+      "estimated_turnout": "6000 Visitors, 250 Exhibitors",
+      "organizer": "Informa Markets - Egypt"
+    },
+    {
+      "name": "TechCrunch Disrupt 2025",
+      "date_place": "27 - 29 Oct 2025, Delhi",
+      "website": "https://10times.com/techcrunch-disrupt-san-francisco",
+      "description": "\"Startups Start Here\"",
+      "event_type": "Conference",
+      "estimated_turnout": "10.0k Delegates",
+      "organizer": "TechCrunch"
+    }
+  ],
+  "status": "success"
+}
